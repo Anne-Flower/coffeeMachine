@@ -1,0 +1,6 @@
+type: unsupported
+custom_name: Keyword "super"
+files:
+  - name: src/Task.java
+    visible: true
+feedback_link: https://hyperskill.org/learn/step/3588#comment
